@@ -1,5 +1,71 @@
 [
  {
+  "id": "7814c162-b10d-48b5-b444-b9a2d19c1841",
+  "title": "Sonnige Toskana mit Villa und Weinbergen",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1661,
+  "regions": 467,
+  "version": "b21798552c9c",
+  "added": "2026-11-29T08:59:42",
+  "puzzle": "bilder/7814c162-b10d-48b5-b444-b9a2d19c1841/puzzle.json",
+  "preview": "bilder/7814c162-b10d-48b5-b444-b9a2d19c1841/preview.png",
+  "size": 475305,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein gewundener Weg führt zwischen hohen Zypressen hinauf zu einem ockerfarbenen Landhaus mit Turm und rotem Ziegeldach. Ringsum wellen sich goldgelbe Felder und grüne Hügel, vorne reihen sich Weinstöcke, und am Wegrand leuchten roter Mohn und silbergrüne Olivenbäume."
+  },
+  "tags": [
+   "Europa",
+   "Natur",
+   "IT"
+  ]
+ },
+ {
+  "id": "c74c7168-0eb9-42c7-9171-17a3329f755e",
+  "title": "Norwegisches Fjorddorf im Sommer",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1661,
+  "regions": 648,
+  "version": "32cfbfffe318",
+  "added": "2026-11-29T08:59:32",
+  "puzzle": "bilder/c74c7168-0eb9-42c7-9171-17a3329f755e/puzzle.json",
+  "preview": "bilder/c74c7168-0eb9-42c7-9171-17a3329f755e/preview.png",
+  "size": 546400,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Rote Fischerhütten mit Grasdächern stehen auf Holzpfählen am Ufer eines Fjords auf den Lofoten, davor liegen bunte Fischerboote am Steg. Hinter dem Dorf mit seiner weißen Holzkirche ragen steile, grüne Berge mit Schneeresten auf."
+  },
+  "tags": [
+   "Europa",
+   "Städte & Dörfer",
+   "NO"
+  ]
+ },
+ {
+  "id": "fb0f7e19-3c4b-4014-afe2-1bcb4437d285",
+  "title": "Lofoten-Dorf am Fjord",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1671,
+  "regions": 351,
+  "version": "bf1820034d77",
+  "added": "2026-11-29T08:59:24",
+  "puzzle": "bilder/fb0f7e19-3c4b-4014-afe2-1bcb4437d285/puzzle.json",
+  "preview": "bilder/fb0f7e19-3c4b-4014-afe2-1bcb4437d285/preview.png",
+  "size": 304912,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Am stillen, tiefblauen Fjord reihen sich rote, gelbe und weiße Holzhäuser, viele davon auf Stelzen über dem Wasser. Auf dem grünen Hang steht eine kleine weiße Kirche, daneben warten Holzgestelle zum Trocknen von Fisch, und dahinter erheben sich schroffe Berge mit Schnee auf den Gipfeln."
+  },
+  "tags": [
+   "Europa",
+   "Städte & Dörfer",
+   "NO"
+  ]
+ },
+ {
   "id": "da8c9767-6b7b-413c-95e1-243670c55dbe",
   "title": "Griechische Inselidylle mit Windmühle",
   "kind": "contour",
