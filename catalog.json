@@ -1,5 +1,47 @@
 [
  {
+  "id": "da8c9767-6b7b-413c-95e1-243670c55dbe",
+  "title": "Griechische Inselidylle mit Windmühle",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1661,
+  "regions": 585,
+  "version": "2202fce48b86",
+  "added": "2026-11-29T08:40:19",
+  "puzzle": "bilder/da8c9767-6b7b-413c-95e1-243670c55dbe/puzzle.json",
+  "preview": "bilder/da8c9767-6b7b-413c-95e1-243670c55dbe/preview.png",
+  "size": 527547,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Auf einem Hügel über dem Meer dreht sich eine weiße Windmühle mit Strohdach und Segeln aus Stoff, daneben blüht pinke Bougainvillea. Darunter schmiegen sich weiße Würfelhäuser mit blauen Türen und eine Kapelle mit blauer Kuppel an den Hang, draußen in der Bucht fährt ein Fischerboot vor einer zweiten Insel."
+  },
+  "tags": [
+   "Europa",
+   "Städte & Dörfer"
+  ]
+ },
+ {
+  "id": "32ce838b-9c65-4fc9-9dd3-76e44f98ce81",
+  "title": "Buntes Mittelmeer-Hafendorf mit Booten",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1661,
+  "regions": 660,
+  "version": "b02340144982",
+  "added": "2026-11-29T08:40:12",
+  "puzzle": "bilder/32ce838b-9c65-4fc9-9dd3-76e44f98ce81/puzzle.json",
+  "preview": "bilder/32ce838b-9c65-4fc9-9dd3-76e44f98ce81/preview.png",
+  "size": 518759,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Bunte Häuser in Gelb, Hellblau, Rosa, Orange und Grün reihen sich an der Kaimauer eines kleinen Mittelmeerhafens, auf den Balkonen blühen rote Geranien. Über den Dächern ragen ein Glockenturm, Zypressen und Pinien auf, und im türkisfarbenen Wasser schaukeln fünf bunte Fischerboote."
+  },
+  "tags": [
+   "Europa",
+   "Städte & Dörfer"
+  ]
+ },
+ {
   "id": "a4fd1167-6ea8-42e2-8055-7bda4a1be95e",
   "title": "Fröhliches Eiscafé an der Strandpromenade",
   "kind": "contour",
