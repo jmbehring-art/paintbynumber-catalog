@@ -1,24 +1,47 @@
 [
  {
+  "id": "6b80297f-69a2-4cb9-9471-a30f83961fdc",
+  "title": "Gefilzte Almwiese mit Kühen",
+  "kind": "freeform",
+  "width": 2491,
+  "height": 1390,
+  "regions": 270,
+  "version": "8c7288f4d2b0",
+  "added": "2026-11-29T13:53:32",
+  "puzzle": "bilder/6b80297f-69a2-4cb9-9471-a30f83961fdc/puzzle.json",
+  "preview": "bilder/6b80297f-69a2-4cb9-9471-a30f83961fdc/preview.png",
+  "size": 1843270,
+  "image": "bilder/6b80297f-69a2-4cb9-9471-a30f83961fdc/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein Filzbild zeigt eine sommerliche Alm: Braun-weiß gefleckte und dunkle Kühe mit Glocken grasen auf einer Wiese voller gelber Blumen und Edelweiß. Dahinter stehen eine Almhütte aus Holz mit Zaun, dunkle Tannen und schneebedeckte Berggipfel unter einem wolkigen Himmel. Beim Ausmalen kommt die weiche Filzstruktur zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Tiere"
+  ]
+ },
+ {
   "id": "8e5abc4c-2414-46a7-ba29-ea17a4e7e121",
   "title": "Gestricktes Segelboot am Strand",
-  "kind": "contour",
+  "kind": "freeform",
   "width": 2408,
   "height": 1856,
-  "regions": 174,
-  "version": "a650325fb3a8",
+  "regions": 196,
+  "version": "7dfda01e30cc",
   "added": "2026-11-29T12:35:30",
   "puzzle": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/puzzle.json",
   "preview": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/preview.png",
-  "size": 3367264,
+  "size": 2636320,
   "image": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/image.jpg",
-  "outlined": true,
+  "handmade": true,
   "source": {
    "credit": "Mit KI erzeugt (Gemini)",
    "about": "Ein gestricktes Wandbild zeigt ein Segelboot mit rot-weiß gestreiftem Rumpf und blau-gelben Segeln auf wogenden Wellen aus Wolle. Am Strand liegen Muscheln, ein Anker und eine Seilrolle, und hinter dem Meer stehen ein Leuchtturm und ein kleines Haus unter Bäumen. Beim Ausmalen kommt die echte Strickstruktur zum Vorschein."
   },
   "tags": [
-   "Alltag"
+   "Handarbeit"
   ]
  },
  {
