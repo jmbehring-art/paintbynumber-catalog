@@ -1,5 +1,27 @@
 [
  {
+  "id": "8e5abc4c-2414-46a7-ba29-ea17a4e7e121",
+  "title": "Gestricktes Segelboot am Strand",
+  "kind": "contour",
+  "width": 2408,
+  "height": 1856,
+  "regions": 174,
+  "version": "a650325fb3a8",
+  "added": "2026-11-29T12:35:30",
+  "puzzle": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/puzzle.json",
+  "preview": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/preview.png",
+  "size": 3367264,
+  "image": "bilder/8e5abc4c-2414-46a7-ba29-ea17a4e7e121/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein gestricktes Wandbild zeigt ein Segelboot mit rot-weiß gestreiftem Rumpf und blau-gelben Segeln auf wogenden Wellen aus Wolle. Am Strand liegen Muscheln, ein Anker und eine Seilrolle, und hinter dem Meer stehen ein Leuchtturm und ein kleines Haus unter Bäumen. Beim Ausmalen kommt die echte Strickstruktur zum Vorschein."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "6b5d26b4-5d1a-45bc-a3b5-0c35b9032177",
   "title": "Mediterranes Bergdorf mit Kirche",
   "kind": "contour",
