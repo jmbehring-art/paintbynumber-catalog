@@ -1,5 +1,47 @@
 [
  {
+  "id": "4b85d94d-1c76-4f86-9e98-fd0d4d452980",
+  "title": "Leuchtturmlicht über dem nächtlichen Meer",
+  "kind": "contour",
+  "width": 2491,
+  "height": 1662,
+  "regions": 110,
+  "version": "6cd3df52e701",
+  "added": "2026-11-30T09:59:54",
+  "puzzle": "bilder/4b85d94d-1c76-4f86-9e98-fd0d4d452980/puzzle.json",
+  "preview": "bilder/4b85d94d-1c76-4f86-9e98-fd0d4d452980/preview.png",
+  "size": 148728,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "In einer sternklaren Nacht mit Mondsichel wirft ein rot-weiß gestreifter Leuchtturm auf der Felsklippe seinen hellen Lichtkegel über das Meer. Im Licht segelt ein kleines Boot, und drüben an der Küste liegt ein Dorf mit roten Dächern."
+  },
+  "tags": [
+   "Natur"
+  ]
+ },
+ {
+  "id": "7b959bc8-b568-4002-a60d-43c65fae2592",
+  "title": "Frau mit buntem Blumen-Sonnenhut",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 217,
+  "version": "0d3939c20a7e",
+  "added": "2026-11-30T09:59:36",
+  "puzzle": "bilder/7b959bc8-b568-4002-a60d-43c65fae2592/puzzle.json",
+  "preview": "bilder/7b959bc8-b568-4002-a60d-43c65fae2592/preview.png",
+  "size": 1757394,
+  "image": "bilder/7b959bc8-b568-4002-a60d-43c65fae2592/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Eine junge Frau mit langen, welligen kastanienbraunen Haaren lächelt unter einem großen, bunt gestreiften Sonnenhut. Rote, gelbe und blaue Hibiskusblüten schmücken das Hutband, dazu trägt sie Perlenohrringe und ein Sommerkleid mit roten Punkten."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "6b80297f-69a2-4cb9-9471-a30f83961fdc",
   "title": "Gefilzte Almwiese mit Kühen",
   "kind": "freeform",
