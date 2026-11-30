@@ -1,5 +1,27 @@
 [
  {
+  "id": "b7f78735-b4db-43d9-a292-d80e81c80f72",
+  "title": "Junger Mann mit Blumen-Strohhut",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 359,
+  "version": "a24bcdd7c671",
+  "added": "2026-11-30T12:45:54",
+  "puzzle": "bilder/b7f78735-b4db-43d9-a292-d80e81c80f72/puzzle.json",
+  "preview": "bilder/b7f78735-b4db-43d9-a292-d80e81c80f72/preview.png",
+  "size": 2631270,
+  "image": "bilder/b7f78735-b4db-43d9-a292-d80e81c80f72/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein junger Mann mit lockigem, dunkelblondem Haar und kurzem Bart lächelt unter einem Strohhut mit gestreiftem Band in Türkis, Orange und Rot, an dem eine rote Hibiskusblüte und große Blätter stecken. Er trägt ein Sommerhemd mit Blättermuster, dahinter schwingen bunte Ornamente aus Ranken, Blättern und Blüten."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "4b85d94d-1c76-4f86-9e98-fd0d4d452980",
   "title": "Leuchtturmlicht über dem nächtlichen Meer",
   "kind": "contour",
