@@ -1,5 +1,28 @@
 [
  {
+  "id": "79f413db-b985-43e3-8204-6d191dfceef9",
+  "title": "Bunter Bauernhof-Quilt",
+  "kind": "freeform",
+  "width": 1536,
+  "height": 1024,
+  "regions": 91,
+  "version": "70923bb472aa",
+  "added": "2026-11-30T15:22:46",
+  "puzzle": "bilder/79f413db-b985-43e3-8204-6d191dfceef9/puzzle.json",
+  "preview": "bilder/79f413db-b985-43e3-8204-6d191dfceef9/preview.png",
+  "size": 947253,
+  "image": "bilder/79f413db-b985-43e3-8204-6d191dfceef9/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein genähter Bilder-Quilt in kräftigen Farben: Eine rote Scheune und ein gelbes Haus mit orangem Dach liegen zwischen grünen Hügeln, ein Sandweg führt an fünf großen Sonnenblumen vorbei. Am Himmel strahlt eine Sonne mit Zacken neben zwei Wolken. Beim Ausmalen kommen gepunktete und karierte Stoffe und die Steppnähte zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Natur"
+  ]
+ },
+ {
   "id": "4b0e6d2c-6560-4cba-ba22-b6b40faf6a3c",
   "title": "Quilt mit Sonnenblumen und roter Scheune",
   "kind": "freeform",
