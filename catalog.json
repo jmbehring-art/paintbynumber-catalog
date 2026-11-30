@@ -1,5 +1,27 @@
 [
  {
+  "id": "ac40cd48-73a9-46d6-8ea6-0248621cd391",
+  "title": "Pastellfarbener Riviera-Hafen",
+  "kind": "contour",
+  "width": 3792,
+  "height": 2544,
+  "regions": 740,
+  "version": "ca4052a7bbc4",
+  "added": "2026-11-30T15:06:54",
+  "puzzle": "bilder/ac40cd48-73a9-46d6-8ea6-0248621cd391/puzzle.json",
+  "preview": "bilder/ac40cd48-73a9-46d6-8ea6-0248621cd391/preview.png",
+  "size": 2932052,
+  "image": "bilder/ac40cd48-73a9-46d6-8ea6-0248621cd391/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein erdachter Hafen an der Riviera in sanften Pastellfarben: Bunte Häuser mit Fensterläden säumen die Kaimauer, davor liegen eine weiße Jacht und zwei hölzerne Motorboote im türkisfarbenen Wasser. Über der Stadt erheben sich ein weißer Kuppelbau und eine Burg mit zwei Türmen, dahinter graue Berge mit Pinien."
+  },
+  "tags": [
+   "Städte & Dörfer"
+  ]
+ },
+ {
   "id": "afa82807-6ea1-49e4-87d8-5f237aa28f28",
   "title": "Riviera-Hafen mit Burg und Kuppelpalast",
   "kind": "contour",
