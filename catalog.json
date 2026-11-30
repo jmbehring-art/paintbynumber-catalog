@@ -1,5 +1,28 @@
 [
  {
+  "id": "4b0e6d2c-6560-4cba-ba22-b6b40faf6a3c",
+  "title": "Quilt mit Sonnenblumen und roter Scheune",
+  "kind": "freeform",
+  "width": 1217,
+  "height": 813,
+  "regions": 103,
+  "version": "bf44f9b0d703",
+  "added": "2026-11-30T15:19:05",
+  "puzzle": "bilder/4b0e6d2c-6560-4cba-ba22-b6b40faf6a3c/puzzle.json",
+  "preview": "bilder/4b0e6d2c-6560-4cba-ba22-b6b40faf6a3c/preview.png",
+  "size": 502976,
+  "image": "bilder/4b0e6d2c-6560-4cba-ba22-b6b40faf6a3c/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein genähter Bilder-Quilt zeigt einen Sommertag auf dem Land: Eine rote Scheune und ein gelbes Bauernhaus stehen zwischen grünen Hügeln, ein Weg schlängelt sich zu großen Sonnenblumen im Vordergrund. Über allem leuchten eine Sonne aus Stoffstrahlen und zwei Wattewolken. Beim Ausmalen kommen Stoffmuster und Steppnähte zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Natur"
+  ]
+ },
+ {
   "id": "ac40cd48-73a9-46d6-8ea6-0248621cd391",
   "title": "Pastellfarbener Riviera-Hafen",
   "kind": "contour",
