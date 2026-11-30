@@ -1,5 +1,27 @@
 [
  {
+  "id": "afa82807-6ea1-49e4-87d8-5f237aa28f28",
+  "title": "Riviera-Hafen mit Burg und Kuppelpalast",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 559,
+  "version": "ead3387956a7",
+  "added": "2026-11-30T13:00:39",
+  "puzzle": "bilder/afa82807-6ea1-49e4-87d8-5f237aa28f28/puzzle.json",
+  "preview": "bilder/afa82807-6ea1-49e4-87d8-5f237aa28f28/preview.png",
+  "size": 2240679,
+  "image": "bilder/afa82807-6ea1-49e4-87d8-5f237aa28f28/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein erdachter Hafen an der Riviera, vom Meer aus gesehen: Vor bunten Häusern mit grünen Fensterläden liegen eine weiße Jacht und zwei hölzerne Motorboote. Dahinter stehen ein Kuppelpalast im Stil der Belle Époque, Palmen und Schirmpinien, links thront eine Burg mit Zinnen auf einem Felsen, im Hintergrund ragen blaugraue Berge in den Himmel."
+  },
+  "tags": [
+   "Städte & Dörfer"
+  ]
+ },
+ {
   "id": "b7f78735-b4db-43d9-a292-d80e81c80f72",
   "title": "Junger Mann mit Blumen-Strohhut",
   "kind": "contour",
