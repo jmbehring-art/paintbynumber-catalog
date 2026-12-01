@@ -142,11 +142,11 @@
   "width": 3072,
   "height": 2048,
   "regions": 395,
-  "version": "fc5cd676356d",
+  "version": "aa9e7c6f6cad",
   "added": "2026-12-01T10:34:23",
   "puzzle": "bilder/fe31da1f-cc54-4a00-8cce-2d1c6a1570b6/puzzle.json",
   "preview": "bilder/fe31da1f-cc54-4a00-8cce-2d1c6a1570b6/preview.png",
-  "size": 2201330,
+  "size": 2183439,
   "image": "bilder/fe31da1f-cc54-4a00-8cce-2d1c6a1570b6/image.jpg",
   "outlined": true,
   "source": {
