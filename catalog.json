@@ -1,5 +1,50 @@
 [
  {
+  "id": "69dc3e34-52c8-4a8f-b10d-b9564c66f0a8",
+  "title": "Prächtiger Pfau im Jugendstil-Balkon",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 859,
+  "version": "99c8f70c4ad2",
+  "added": "2026-12-02T10:11:03",
+  "puzzle": "bilder/69dc3e34-52c8-4a8f-b10d-b9564c66f0a8/puzzle.json",
+  "preview": "bilder/69dc3e34-52c8-4a8f-b10d-b9564c66f0a8/preview.png",
+  "size": 3600679,
+  "image": "bilder/69dc3e34-52c8-4a8f-b10d-b9564c66f0a8/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein blauer Pfau steht auf einer steinernen Balustrade und schlägt sein Rad aus grünen Federn mit großen türkis-goldenen Augen. Rosa und weiße Blüten ranken sich in den Ecken, dahinter schwingen Jugendstil-Ornamente aus Lilien, Medaillons und Bögen."
+  },
+  "tags": [
+   "Tiere",
+   "Natur"
+  ]
+ },
+ {
+  "id": "a1f0abfd-722b-4ff9-a188-6985f8e7a1f3",
+  "title": "Marokkanische Teestunde im Mosaikbogen",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 814,
+  "version": "578a847d307c",
+  "added": "2026-12-02T10:10:53",
+  "puzzle": "bilder/a1f0abfd-722b-4ff9-a188-6985f8e7a1f3/puzzle.json",
+  "preview": "bilder/a1f0abfd-722b-4ff9-a188-6985f8e7a1f3/preview.png",
+  "size": 3099646,
+  "image": "bilder/a1f0abfd-722b-4ff9-a188-6985f8e7a1f3/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Auf einem Messingtablett stehen eine silberne Teekanne, vier bunt bemalte Teegläser, Orangen und frische Minze. Dahinter leuchtet ein Bogen aus marokkanischen Zellige-Fliesen mit Sternen, Rosetten und geometrischen Mustern."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "746b409b-f76d-4e04-bd69-d2508f97d5be",
   "title": "Tropischer Hafen mit bunten Kolonialhäusern",
   "kind": "contour",
