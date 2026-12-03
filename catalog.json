@@ -1,5 +1,22 @@
 [
  {
+  "id": "a73a45b7-7b53-40fa-acdb-b93a77835b61",
+  "title": "Mandala 101",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 204,
+  "version": "0ab694f4a790",
+  "added": "2026-12-03T09:18:12",
+  "puzzle": "bilder/a73a45b7-7b53-40fa-acdb-b93a77835b61/puzzle.json",
+  "preview": "bilder/a73a45b7-7b53-40fa-acdb-b93a77835b61/preview.png",
+  "size": 354224,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "69dc3e34-52c8-4a8f-b10d-b9564c66f0a8",
   "title": "Prächtiger Pfau im Jugendstil-Balkon",
   "kind": "contour",
