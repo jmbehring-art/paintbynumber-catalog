@@ -1,5 +1,51 @@
 [
  {
+  "id": "a1c38c87-1ab4-463c-ad3e-5a6038ddb33e",
+  "title": "Prächtiger Blumenkorb im Jugendstil",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 1210,
+  "version": "1e1b2c0c2deb",
+  "added": "2026-12-04T08:59:33",
+  "puzzle": "bilder/a1c38c87-1ab4-463c-ad3e-5a6038ddb33e/puzzle.json",
+  "preview": "bilder/a1c38c87-1ab4-463c-ad3e-5a6038ddb33e/preview.png",
+  "size": 3833382,
+  "image": "bilder/a1c38c87-1ab4-463c-ad3e-5a6038ddb33e/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein geflochtener Korb quillt über vor Pfingstrosen, Rosen, Ranunkeln, Tulpen und Hortensien. Dahinter rankt eine Jugendstil-Tapete mit großen Blütenmedaillons und Blattranken."
+  },
+  "tags": [
+   "Natur"
+  ]
+ },
+ {
+  "id": "e9d78a4a-9a39-4c44-8822-39ae416216df",
+  "title": "Cappuccino vor Zitronenfliesen",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 748,
+  "version": "855263fee2fb",
+  "added": "2026-12-04T08:58:47",
+  "puzzle": "bilder/e9d78a4a-9a39-4c44-8822-39ae416216df/puzzle.json",
+  "preview": "bilder/e9d78a4a-9a39-4c44-8822-39ae416216df/preview.png",
+  "size": 3325531,
+  "image": "bilder/e9d78a4a-9a39-4c44-8822-39ae416216df/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Auf einem Marmortisch stehen zwei Cappuccinotassen, Milchkännchen, Zuckerdose und Cantucci, verziert mit blau-goldener Majolika. Dahinter leuchten italienische Fliesen mit Zitronen und blauen Ranken wie in einem Café an der Amalfiküste."
+  },
+  "tags": [
+   "Alltag",
+   "Europa",
+   "IT"
+  ]
+ },
+ {
   "id": "2e5fcb02-a308-4bc4-a890-3e7e966cabf7",
   "title": "Mandala 102",
   "kind": "contour",
