@@ -1,5 +1,51 @@
 [
  {
+  "id": "ce0804c3-ffa2-4a57-875d-1051dcf339a3",
+  "title": "Geschmückter Elefant vor dem Mogulpalast",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 1619,
+  "version": "de85dcfba97f",
+  "added": "2026-12-05T07:13:59",
+  "puzzle": "bilder/ce0804c3-ffa2-4a57-875d-1051dcf339a3/puzzle.json",
+  "preview": "bilder/ce0804c3-ffa2-4a57-875d-1051dcf339a3/preview.png",
+  "size": 4203458,
+  "image": "bilder/ce0804c3-ffa2-4a57-875d-1051dcf339a3/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein festlich geschmückter indischer Elefant trägt Stirnschmuck, eine bestickte Satteldecke mit Quasten und einen kleinen Baldachin. Dahinter erhebt sich ein Torbogen im Mogulstil mit Blumenintarsien, Lotosrosetten und Paisleymustern."
+  },
+  "tags": [
+   "Tiere",
+   "Asien"
+  ]
+ },
+ {
+  "id": "1be8ed59-d5d1-45b5-8844-5e1d5ae063e0",
+  "title": "Familie beim Drachensteigen am Strand",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 570,
+  "version": "ff796848f648",
+  "added": "2026-12-05T07:13:47",
+  "puzzle": "bilder/1be8ed59-d5d1-45b5-8844-5e1d5ae063e0/puzzle.json",
+  "preview": "bilder/1be8ed59-d5d1-45b5-8844-5e1d5ae063e0/preview.png",
+  "size": 2466130,
+  "image": "bilder/1be8ed59-d5d1-45b5-8844-5e1d5ae063e0/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Eine Familie verbringt einen windigen Sonnentag am Strand: Vater und Tochter lassen einen bunten Fischdrachen steigen, Mutter und Kleinkind sitzen auf der Picknickdecke, der Großvater winkt, und der Hund jagt seinem Ball nach. Im Hintergrund stehen Dünen, ein rot-weißer Leuchtturm und Segelboote."
+  },
+  "tags": [
+   "Alltag",
+   "Natur"
+  ]
+ },
+ {
   "id": "a1c38c87-1ab4-463c-ad3e-5a6038ddb33e",
   "title": "Prächtiger Blumenkorb im Jugendstil",
   "kind": "contour",
