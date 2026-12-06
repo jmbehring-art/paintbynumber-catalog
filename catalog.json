@@ -1,5 +1,61 @@
 [
  {
+  "id": "e35fb990-58b8-465a-83dd-60f706381808",
+  "title": "Mandala 104",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 316,
+  "version": "8a6d8811c0db",
+  "added": "2026-12-06T02:55:50",
+  "puzzle": "bilder/e35fb990-58b8-465a-83dd-60f706381808/puzzle.json",
+  "preview": "bilder/e35fb990-58b8-465a-83dd-60f706381808/preview.png",
+  "size": 449020,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "4a86098c-698a-4509-a1a0-fc0094a8c5b8",
+  "title": "Mandala 103",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 170,
+  "version": "cd0417017ec8",
+  "added": "2026-12-06T02:55:49",
+  "puzzle": "bilder/4a86098c-698a-4509-a1a0-fc0094a8c5b8/puzzle.json",
+  "preview": "bilder/4a86098c-698a-4509-a1a0-fc0094a8c5b8/preview.png",
+  "size": 310155,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "6cde7e6d-9f1e-460d-b31c-75b4f75203c9",
+  "title": "Festlicher Adventskranz im Weihnachtsmuster",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 654,
+  "version": "5689b6c0e323",
+  "added": "2026-12-06T02:55:16",
+  "puzzle": "bilder/6cde7e6d-9f1e-460d-b31c-75b4f75203c9/puzzle.json",
+  "preview": "bilder/6cde7e6d-9f1e-460d-b31c-75b4f75203c9/preview.png",
+  "size": 2705563,
+  "image": "bilder/6cde7e6d-9f1e-460d-b31c-75b4f75203c9/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein Adventskranz aus Tannengrün mit Zapfen, roten Beeren, Sternen und Kugeln steht auf einem runden Holztisch, vorne eine große rote Schleife. Zwei der vier roten Kerzen brennen schon. Dahinter ein weihnachtliches Muster aus Schneeflocken, Tannenbäumen, Stechpalmenzweigen, Kugeln und roten Bändern."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "ce0804c3-ffa2-4a57-875d-1051dcf339a3",
   "title": "Geschmückter Elefant vor dem Mogulpalast",
   "kind": "contour",
