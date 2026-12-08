@@ -1,5 +1,22 @@
 [
  {
+  "id": "52302254-2a1d-4eb3-a9f0-ed15ee743687",
+  "title": "Mandala 106",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 279,
+  "version": "e6e41fd921a4",
+  "added": "2026-12-08T06:10:44",
+  "puzzle": "bilder/52302254-2a1d-4eb3-a9f0-ed15ee743687/puzzle.json",
+  "preview": "bilder/52302254-2a1d-4eb3-a9f0-ed15ee743687/preview.png",
+  "size": 386655,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "9ee0c498-676c-4f4e-be2e-07e81aeaa4c1",
   "title": "Mandala 105",
   "kind": "contour",
