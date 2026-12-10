@@ -1,5 +1,28 @@
 [
  {
+  "id": "7c2db718-5144-4928-8de1-86def90c9a11",
+  "title": "Familienpicknick am See",
+  "kind": "contour",
+  "width": 3744,
+  "height": 2496,
+  "regions": 909,
+  "version": "b11efbd5e816",
+  "added": "2026-12-10T10:07:02",
+  "puzzle": "bilder/7c2db718-5144-4928-8de1-86def90c9a11/puzzle.json",
+  "preview": "bilder/7c2db718-5144-4928-8de1-86def90c9a11/preview.png",
+  "size": 3657411,
+  "image": "bilder/7c2db718-5144-4928-8de1-86def90c9a11/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Eine Familie macht Picknick am See, und alles geht ein bisschen schief: Der Vater zieht einen winzigen Fisch aus dem Wasser, der Oma weht der Hut davon, Äpfel kullern über die Decke, und der Dackel flitzt über die Wiese. Der Opa schläft mit einem Buch auf dem Gesicht im Liegestuhl, die Kinder bauen eine Sandburg, und eine Ente schaut zu."
+  },
+  "tags": [
+   "Alltag",
+   "Natur"
+  ]
+ },
+ {
   "id": "79e9f953-c583-4524-90a3-9f782820b07f",
   "title": "Mandala 108",
   "kind": "contour",
