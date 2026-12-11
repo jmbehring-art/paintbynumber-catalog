@@ -1,5 +1,22 @@
 [
  {
+  "id": "5f115fe3-bcb9-453f-a92f-3c0f97ceab90",
+  "title": "Mandala 109",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 315,
+  "version": "ff75c6bd8ba4",
+  "added": "2026-12-11T09:45:37",
+  "puzzle": "bilder/5f115fe3-bcb9-453f-a92f-3c0f97ceab90/puzzle.json",
+  "preview": "bilder/5f115fe3-bcb9-453f-a92f-3c0f97ceab90/preview.png",
+  "size": 451156,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "7c2db718-5144-4928-8de1-86def90c9a11",
   "title": "Familienpicknick am See",
   "kind": "contour",
