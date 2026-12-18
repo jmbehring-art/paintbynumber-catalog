@@ -1,5 +1,46 @@
 [
  {
+  "id": "fafb7d76-b5f9-4531-9349-3643c532f883",
+  "title": "Mandala 204",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 254,
+  "version": "d8424967403e",
+  "added": "2026-12-18T07:28:59",
+  "puzzle": "bilder/fafb7d76-b5f9-4531-9349-3643c532f883/puzzle.json",
+  "preview": "bilder/fafb7d76-b5f9-4531-9349-3643c532f883/preview.png",
+  "size": 378550,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "cfc70dde-eec0-4269-863d-efbf7f7b2d71",
+  "title": "Hahn vor polnischem Scherenschnitt",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 555,
+  "version": "225056d7e5ee",
+  "added": "2026-12-18T07:28:26",
+  "puzzle": "bilder/cfc70dde-eec0-4269-863d-efbf7f7b2d71/puzzle.json",
+  "preview": "bilder/cfc70dde-eec0-4269-863d-efbf7f7b2d71/preview.png",
+  "size": 2958987,
+  "image": "bilder/cfc70dde-eec0-4269-863d-efbf7f7b2d71/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein stolzer, bunter Hahn steht auf einer bemalten Holztruhe. Dahinter ranken sich Blumen, Blätter und zwei kleinere Hähne wie bei den Wycinanki, den farbenfrohen Scherenschnitten aus Polen, die traditionell symmetrisch angelegt sind."
+  },
+  "tags": [
+   "Tiere",
+   "Europa",
+   "PL"
+  ]
+ },
+ {
   "id": "f87246b0-a1ba-4953-aba6-6481f0247899",
   "title": "Mandala 203",
   "kind": "contour",
