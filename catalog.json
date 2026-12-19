@@ -1,5 +1,46 @@
 [
  {
+  "id": "f0273761-a02e-4c8a-b887-4a1bad019b7d",
+  "title": "Schaukelpferd vor norwegischer Rosenmalerei",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 732,
+  "version": "8e1018113ce9",
+  "added": "2026-12-19T07:16:32",
+  "puzzle": "bilder/f0273761-a02e-4c8a-b887-4a1bad019b7d/puzzle.json",
+  "preview": "bilder/f0273761-a02e-4c8a-b887-4a1bad019b7d/preview.png",
+  "size": 3165082,
+  "image": "bilder/f0273761-a02e-4c8a-b887-4a1bad019b7d/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein festlich geschmücktes Schaukelpferd mit goldenen Glöckchen steht zwischen Geschenken, Äpfeln und Tannenzweigen. Die großen Ranken, Rosen und Tulpen im Hintergrund sind der Rosenmalerei nachempfunden, der traditionellen Bauernmalerei aus Norwegen."
+  },
+  "tags": [
+   "Alltag",
+   "Europa",
+   "NO"
+  ]
+ },
+ {
+  "id": "e5d020c7-13e5-4141-85e6-dda64143d0e4",
+  "title": "Mandala 205",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 363,
+  "version": "4d08685ed53b",
+  "added": "2026-12-19T07:16:11",
+  "puzzle": "bilder/e5d020c7-13e5-4141-85e6-dda64143d0e4/puzzle.json",
+  "preview": "bilder/e5d020c7-13e5-4141-85e6-dda64143d0e4/preview.png",
+  "size": 468943,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "fafb7d76-b5f9-4531-9349-3643c532f883",
   "title": "Mandala 204",
   "kind": "contour",
