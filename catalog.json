@@ -1,5 +1,44 @@
 [
  {
+  "id": "4a18a244-2fff-4c19-86e9-599b448442f2",
+  "title": "Sonniges Frühstück am Fenster",
+  "kind": "contour",
+  "width": 2048,
+  "height": 3072,
+  "regions": 458,
+  "version": "31c77ce3ea80",
+  "added": "2026-12-20T01:57:00",
+  "puzzle": "bilder/4a18a244-2fff-4c19-86e9-599b448442f2/puzzle.json",
+  "preview": "bilder/4a18a244-2fff-4c19-86e9-599b448442f2/preview.png",
+  "size": 1937801,
+  "image": "bilder/4a18a244-2fff-4c19-86e9-599b448442f2/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein gedeckter Frühstückstisch am Fenster: Kaffeekanne, Brötchen, Spiegelei, Orangensaft und ein paar Tulpen. Draußen scheint die Sonne – ein ruhiger Morgen, an dem niemand in Eile ist."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
+  "id": "8544a7af-239e-41a1-be43-157e4a39dabd",
+  "title": "Mandala 206",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 232,
+  "version": "cb8542dbbfe2",
+  "added": "2026-12-20T01:56:34",
+  "puzzle": "bilder/8544a7af-239e-41a1-be43-157e4a39dabd/puzzle.json",
+  "preview": "bilder/8544a7af-239e-41a1-be43-157e4a39dabd/preview.png",
+  "size": 382248,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "f0273761-a02e-4c8a-b887-4a1bad019b7d",
   "title": "Schaukelpferd vor norwegischer Rosenmalerei",
   "kind": "contour",
