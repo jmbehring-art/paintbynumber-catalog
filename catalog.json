@@ -1,5 +1,44 @@
 [
  {
+  "id": "b9b67f48-4fa4-478b-94fa-8d08ac0c194f",
+  "title": "Mandala 207",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 259,
+  "version": "989691140924",
+  "added": "2026-12-21T13:09:59",
+  "puzzle": "bilder/b9b67f48-4fa4-478b-94fa-8d08ac0c194f/puzzle.json",
+  "preview": "bilder/b9b67f48-4fa4-478b-94fa-8d08ac0c194f/preview.png",
+  "size": 360435,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "a174496c-9991-4859-beea-ca0763a8e05b",
+  "title": "Fröhlicher Wäschetag im Garten",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 715,
+  "version": "98f8887f3bf9",
+  "added": "2026-12-21T13:09:06",
+  "puzzle": "bilder/a174496c-9991-4859-beea-ca0763a8e05b/puzzle.json",
+  "preview": "bilder/a174496c-9991-4859-beea-ca0763a8e05b/preview.png",
+  "size": 2332936,
+  "image": "bilder/a174496c-9991-4859-beea-ca0763a8e05b/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Bunte Handtücher, ein gestreiftes Hemd und eine geblümte Bettdecke flattern an der Wäscheleine im Garten. Daneben stehen der Weidenkorb und ein Beet voller Sonnenblumen – ein Sommertag, an dem die Wäsche im Wind trocknet."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "4a18a244-2fff-4c19-86e9-599b448442f2",
   "title": "Sonniges Frühstück am Fenster",
   "kind": "contour",
