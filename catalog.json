@@ -1,5 +1,46 @@
 [
  {
+  "id": "4bc5ad18-4eec-44e6-adf2-a5e8e011595d",
+  "title": "Quilt vom verschneiten Bergdorf",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 92,
+  "version": "547dda711227",
+  "added": "2026-12-22T07:13:10",
+  "puzzle": "bilder/4bc5ad18-4eec-44e6-adf2-a5e8e011595d/puzzle.json",
+  "preview": "bilder/4bc5ad18-4eec-44e6-adf2-a5e8e011595d/preview.png",
+  "size": 1647205,
+  "image": "bilder/4bc5ad18-4eec-44e6-adf2-a5e8e011595d/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein genähter Bilder-Quilt zeigt einen sonnigen Wintertag in den Bergen: Bunte Häuser mit dicken Schneehauben und ein kleiner Uhrturm stehen zwischen Tannen am See, auf dem zwei Ruderboote liegen. Dahinter erheben sich verschneite Gipfel. Beim Ausmalen kommen Stoffmuster und Steppnähte zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Städte & Dörfer",
+   "Natur"
+  ]
+ },
+ {
+  "id": "b4998423-b491-4cb1-b47b-e04fdd3b9811",
+  "title": "Mandala 208",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 450,
+  "version": "55d1ba3d301d",
+  "added": "2026-12-22T07:12:50",
+  "puzzle": "bilder/b4998423-b491-4cb1-b47b-e04fdd3b9811/puzzle.json",
+  "preview": "bilder/b4998423-b491-4cb1-b47b-e04fdd3b9811/preview.png",
+  "size": 501320,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
   "id": "b9b67f48-4fa4-478b-94fa-8d08ac0c194f",
   "title": "Mandala 207",
   "kind": "contour",
