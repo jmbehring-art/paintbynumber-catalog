@@ -1,5 +1,46 @@
 [
  {
+  "id": "02e7178a-1c96-492b-a57f-f41373e9bcd5",
+  "title": "Mandala 209",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 374,
+  "version": "fc364d113fea",
+  "added": "2026-12-23T06:59:08",
+  "puzzle": "bilder/02e7178a-1c96-492b-a57f-f41373e9bcd5/puzzle.json",
+  "preview": "bilder/02e7178a-1c96-492b-a57f-f41373e9bcd5/preview.png",
+  "size": 467908,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "e3109223-2324-4070-9cd6-8978b9b5115d",
+  "title": "Gefilzter Winterwald mit Fuchs und Eule",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 147,
+  "version": "89b09c11d519",
+  "added": "2026-12-23T06:58:19",
+  "puzzle": "bilder/e3109223-2324-4070-9cd6-8978b9b5115d/puzzle.json",
+  "preview": "bilder/e3109223-2324-4070-9cd6-8978b9b5115d/preview.png",
+  "size": 1835963,
+  "image": "bilder/e3109223-2324-4070-9cd6-8978b9b5115d/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein Filzbild zeigt einen stillen Winterwald im Abendlicht: Ein Fuchs sitzt im Schnee, auf einem Ast wacht eine Eule, und ein Rotkehlchen hat sich auf einem Baumstumpf niedergelassen. Zwischen Birken und Tannen schlängelt sich ein Bach. Beim Ausmalen kommt die weiche Filzstruktur zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Tiere",
+   "Natur"
+  ]
+ },
+ {
   "id": "4bc5ad18-4eec-44e6-adf2-a5e8e011595d",
   "title": "Quilt vom verschneiten Bergdorf",
   "kind": "freeform",
