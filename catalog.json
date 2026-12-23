@@ -1,5 +1,44 @@
 [
  {
+  "id": "085a191c-6a8c-40e8-907d-3fb1336b152d",
+  "title": "Mandala 210",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 303,
+  "version": "091792d332a1",
+  "added": "2026-12-24T00:02:27",
+  "puzzle": "bilder/085a191c-6a8c-40e8-907d-3fb1336b152d/puzzle.json",
+  "preview": "bilder/085a191c-6a8c-40e8-907d-3fb1336b152d/preview.png",
+  "size": 405127,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "fbd9e34a-6047-4776-93e0-1bd1d0f9175c",
+  "title": "Heiligabend im Weihnachtszimmer",
+  "kind": "contour",
+  "width": 2048,
+  "height": 3072,
+  "regions": 773,
+  "version": "cbde2814863c",
+  "added": "2026-12-24T00:01:46",
+  "puzzle": "bilder/fbd9e34a-6047-4776-93e0-1bd1d0f9175c/puzzle.json",
+  "preview": "bilder/fbd9e34a-6047-4776-93e0-1bd1d0f9175c/preview.png",
+  "size": 2654496,
+  "image": "bilder/fbd9e34a-6047-4776-93e0-1bd1d0f9175c/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Der Tannenbaum ist geschmückt, die Kerzen brennen, und darunter liegen die Geschenke. Am Kamin hängen die Strümpfe, auf dem Tisch stehen Plätzchen und Tee, und draußen liegt Schnee auf den Dächern – Heiligabend im warmen Wohnzimmer."
+  },
+  "tags": [
+   "Alltag"
+  ]
+ },
+ {
   "id": "02e7178a-1c96-492b-a57f-f41373e9bcd5",
   "title": "Mandala 209",
   "kind": "contour",
