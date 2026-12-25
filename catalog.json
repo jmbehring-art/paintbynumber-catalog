@@ -1,5 +1,44 @@
 [
  {
+  "id": "51d51ac1-8413-40be-b3ad-8eb4c21f883b",
+  "title": "Mandala 211",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 282,
+  "version": "01f759051221",
+  "added": "2026-12-25T07:45:04",
+  "puzzle": "bilder/51d51ac1-8413-40be-b3ad-8eb4c21f883b/puzzle.json",
+  "preview": "bilder/51d51ac1-8413-40be-b3ad-8eb4c21f883b/preview.png",
+  "size": 383681,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "00d90d1c-c294-4c54-ba9b-9cfe1d75d11b",
+  "title": "Elch vor norwegischem Strickmuster",
+  "kind": "contour",
+  "width": 3052,
+  "height": 2034,
+  "regions": 192,
+  "version": "ebc0b1ed7e03",
+  "added": "2026-12-25T07:43:55",
+  "puzzle": "bilder/00d90d1c-c294-4c54-ba9b-9cfe1d75d11b/puzzle.json",
+  "preview": "bilder/00d90d1c-c294-4c54-ba9b-9cfe1d75d11b/preview.png",
+  "size": 1559564,
+  "image": "bilder/00d90d1c-c294-4c54-ba9b-9cfe1d75d11b/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "Ein freundlicher Elch mit rot-weiß gestreiftem Schal steht zwischen zwei verschneiten Tannen. Der Hintergrund ist einem Norwegerpullover nachempfunden: breite Bänder mit großen Sternen, Zacken und springenden Rentieren."
+  },
+  "tags": [
+   "Tiere"
+  ]
+ },
+ {
   "id": "085a191c-6a8c-40e8-907d-3fb1336b152d",
   "title": "Mandala 210",
   "kind": "contour",
