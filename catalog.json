@@ -1,5 +1,45 @@
 [
  {
+  "id": "01c5eafa-c455-4af0-8be5-6466f76af098",
+  "title": "Mandala 212",
+  "kind": "contour",
+  "width": 2048,
+  "height": 2048,
+  "regions": 275,
+  "version": "89db14560115",
+  "added": "2026-12-26T00:06:16",
+  "puzzle": "bilder/01c5eafa-c455-4af0-8be5-6466f76af098/puzzle.json",
+  "preview": "bilder/01c5eafa-c455-4af0-8be5-6466f76af098/preview.png",
+  "size": 350800,
+  "mandala": true,
+  "tags": [
+   "Mandala"
+  ]
+ },
+ {
+  "id": "292f471d-d420-4ed1-9fe6-a0c3874842ee",
+  "title": "Kleiner Bahnhof im Schnee",
+  "kind": "contour",
+  "width": 3072,
+  "height": 2048,
+  "regions": 1124,
+  "version": "3141c35d2111",
+  "added": "2026-12-26T00:05:43",
+  "puzzle": "bilder/292f471d-d420-4ed1-9fe6-a0c3874842ee/puzzle.json",
+  "preview": "bilder/292f471d-d420-4ed1-9fe6-a0c3874842ee/preview.png",
+  "size": 2915891,
+  "image": "bilder/292f471d-d420-4ed1-9fe6-a0c3874842ee/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (ChatGPT)",
+   "about": "An einem verschneiten Dorfbahnhof wartet eine grüne Dampflok mit zwei Holzwagen auf ihre Fahrgäste. Der Bahnhofsvorsteher leuchtet mit der Laterne, Reisende kommen mit ihren Koffern, und ein Kind zieht seinen Schlitten durch den Schnee."
+  },
+  "tags": [
+   "Alltag",
+   "Städte & Dörfer"
+  ]
+ },
+ {
   "id": "51d51ac1-8413-40be-b3ad-8eb4c21f883b",
   "title": "Mandala 211",
   "kind": "contour",
