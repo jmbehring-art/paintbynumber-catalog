@@ -1,5 +1,28 @@
 [
  {
+  "id": "1df9923e-ecb3-4a2d-8096-f8d85bff7a9e",
+  "title": "Gestrickte Heißluftballons über den Hügeln",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 62,
+  "version": "24b695c716d6",
+  "added": "2026-12-27T08:49:43",
+  "puzzle": "bilder/1df9923e-ecb3-4a2d-8096-f8d85bff7a9e/puzzle.json",
+  "preview": "bilder/1df9923e-ecb3-4a2d-8096-f8d85bff7a9e/preview.png",
+  "size": 2899977,
+  "image": "bilder/1df9923e-ecb3-4a2d-8096-f8d85bff7a9e/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein gestricktes Wandbild zeigt fünf gestreifte Heißluftballons über einer Hügellandschaft. Unten fließt ein Fluss an einem Haus mit rotem Dach, Bäumen und einem goldenen Feld vorbei. Beim Ausmalen kommen die Strickmaschen zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Natur"
+  ]
+ },
+ {
   "id": "01c5eafa-c455-4af0-8be5-6466f76af098",
   "title": "Mandala 212",
   "kind": "contour",
