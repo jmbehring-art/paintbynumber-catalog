@@ -1,5 +1,29 @@
 [
  {
+  "id": "d213a138-b4f5-48f4-b60b-a24803184372",
+  "title": "Gefilzte Pinguine unter dem Polarlicht",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 79,
+  "version": "05747bb5f714",
+  "added": "2026-12-28T07:48:56",
+  "puzzle": "bilder/d213a138-b4f5-48f4-b60b-a24803184372/puzzle.json",
+  "preview": "bilder/d213a138-b4f5-48f4-b60b-a24803184372/preview.png",
+  "size": 2031365,
+  "image": "bilder/d213a138-b4f5-48f4-b60b-a24803184372/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein Filzbild zeigt eine Pinguinfamilie mit ihrem grauen Küken auf dem Eis, daneben ruht eine Robbe. Hinter Eisbergen und dunklem Wasser ziehen grüne, türkise und violette Polarlichter über den Sternenhimmel. Beim Ausmalen kommt die weiche Filzstruktur zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Tiere",
+   "Natur"
+  ]
+ },
+ {
   "id": "1df9923e-ecb3-4a2d-8096-f8d85bff7a9e",
   "title": "Gestrickte Heißluftballons über den Hügeln",
   "kind": "freeform",
