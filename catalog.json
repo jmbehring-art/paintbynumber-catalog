@@ -1,5 +1,29 @@
 [
  {
+  "id": "09166c3e-9976-47c9-b87b-022c01435fda",
+  "title": "Gestrickte Unterwasserwelt",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 165,
+  "version": "2fe13709ecd4",
+  "added": "2026-12-30T00:38:08",
+  "puzzle": "bilder/09166c3e-9976-47c9-b87b-022c01435fda/puzzle.json",
+  "preview": "bilder/09166c3e-9976-47c9-b87b-022c01435fda/preview.png",
+  "size": 2931085,
+  "image": "bilder/09166c3e-9976-47c9-b87b-022c01435fda/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein gestricktes Wandbild zeigt das bunte Leben im Meer: Eine große Schildkröte schwimmt zwischen Fischen in kräftigen Farben, links streckt ein rosa Krake seine Arme aus. Am Grund liegen Korallen, Muscheln, Steine und ein Seestern. Beim Ausmalen kommen die Strickmaschen zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Tiere",
+   "Natur"
+  ]
+ },
+ {
   "id": "1ecf18cd-43e9-4e8f-8a0c-74e156578ff7",
   "title": "Quilt vom bunten Fischerhafen",
   "kind": "freeform",
