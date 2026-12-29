@@ -1,5 +1,28 @@
 [
  {
+  "id": "1ecf18cd-43e9-4e8f-8a0c-74e156578ff7",
+  "title": "Quilt vom bunten Fischerhafen",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 138,
+  "version": "7dc53e4a02a8",
+  "added": "2026-12-29T07:12:27",
+  "puzzle": "bilder/1ecf18cd-43e9-4e8f-8a0c-74e156578ff7/puzzle.json",
+  "preview": "bilder/1ecf18cd-43e9-4e8f-8a0c-74e156578ff7/preview.png",
+  "size": 1528426,
+  "image": "bilder/1ecf18cd-43e9-4e8f-8a0c-74e156578ff7/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein genähter Bilder-Quilt zeigt einen kleinen Hafen im Sommer: Sieben schmale Häuser in verschiedenen Farben stehen an der Kaimauer, davor liegen drei Fischerboote. Möwen kreisen über dem Wasser, und auf der Landzunge steht ein rot-weißer Leuchtturm. Beim Ausmalen kommen Stoffmuster und Steppnähte zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Städte & Dörfer"
+  ]
+ },
+ {
   "id": "d213a138-b4f5-48f4-b60b-a24803184372",
   "title": "Gefilzte Pinguine unter dem Polarlicht",
   "kind": "freeform",
