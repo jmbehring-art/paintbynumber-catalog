@@ -1,5 +1,28 @@
 [
  {
+  "id": "ec579e9d-74a5-4113-81ea-7bea072985e6",
+  "title": "Silvesterfeuerwerk über der Altstadt",
+  "kind": "contour",
+  "width": 2688,
+  "height": 1512,
+  "regions": 591,
+  "version": "c0716858fb1c",
+  "added": "2026-12-31T07:05:47",
+  "puzzle": "bilder/ec579e9d-74a5-4113-81ea-7bea072985e6/puzzle.json",
+  "preview": "bilder/ec579e9d-74a5-4113-81ea-7bea072985e6/preview.png",
+  "size": 1643457,
+  "image": "bilder/ec579e9d-74a5-4113-81ea-7bea072985e6/image.jpg",
+  "outlined": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Kurz vor Mitternacht: Über den bunten Giebelhäusern und der alten Steinbrücke blüht das Feuerwerk in Gold, Rot, Blau und Grün und spiegelt sich im Fluss. Auf dem Balkon stehen Sekt und Gläser bereit, um auf das neue Jahr anzustoßen."
+  },
+  "tags": [
+   "Alltag",
+   "Europa"
+  ]
+ },
+ {
   "id": "09166c3e-9976-47c9-b87b-022c01435fda",
   "title": "Gestrickte Unterwasserwelt",
   "kind": "freeform",
