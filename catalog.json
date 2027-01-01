@@ -1,5 +1,29 @@
 [
  {
+  "id": "3f1cd97e-83e5-4207-9d3f-34b1d5799e2e",
+  "title": "Quilt vom japanischen Teegarten",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 187,
+  "version": "61ada5c22ace",
+  "added": "2027-01-01T09:31:43",
+  "puzzle": "bilder/3f1cd97e-83e5-4207-9d3f-34b1d5799e2e/puzzle.json",
+  "preview": "bilder/3f1cd97e-83e5-4207-9d3f-34b1d5799e2e/preview.png",
+  "size": 2011753,
+  "image": "bilder/3f1cd97e-83e5-4207-9d3f-34b1d5799e2e/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein genähter Bilder-Quilt zeigt einen japanischen Garten im Frühling: Ein Teehaus mit geschwungenem Dach steht neben blühenden Kirschbäumen, eine rote Bogenbrücke führt über den Teich mit Kois und Seerosen. Im Hintergrund erhebt sich ein verschneiter Berg unter der roten Sonne. Beim Ausmalen kommen Stoffmuster und Steppnähte zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Natur",
+   "Asien"
+  ]
+ },
+ {
   "id": "ec579e9d-74a5-4113-81ea-7bea072985e6",
   "title": "Silvesterfeuerwerk über der Altstadt",
   "kind": "contour",
