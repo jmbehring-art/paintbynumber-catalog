@@ -1,5 +1,29 @@
 [
  {
+  "id": "8f5f9b9c-f9d5-4197-be03-c98f19515cb3",
+  "title": "Gestricktes Hundegespann im Schnee",
+  "kind": "freeform",
+  "width": 2496,
+  "height": 1664,
+  "regions": 155,
+  "version": "12c155ff0903",
+  "added": "2027-01-02T08:55:55",
+  "puzzle": "bilder/8f5f9b9c-f9d5-4197-be03-c98f19515cb3/puzzle.json",
+  "preview": "bilder/8f5f9b9c-f9d5-4197-be03-c98f19515cb3/preview.png",
+  "size": 2808733,
+  "image": "bilder/8f5f9b9c-f9d5-4197-be03-c98f19515cb3/image.jpg",
+  "handmade": true,
+  "source": {
+   "credit": "Mit KI erzeugt (Gemini)",
+   "about": "Ein gestricktes Wandbild zeigt vier Huskys, die einen Holzschlitten durch den Schnee ziehen. Dahinter stehen verschneite Tannen, eine rote Blockhütte und Berge im Abendlicht. Beim Ausmalen kommen die Strickmaschen zum Vorschein."
+  },
+  "tags": [
+   "Handarbeit",
+   "Tiere",
+   "Natur"
+  ]
+ },
+ {
   "id": "3f1cd97e-83e5-4207-9d3f-34b1d5799e2e",
   "title": "Quilt vom japanischen Teegarten",
   "kind": "freeform",
